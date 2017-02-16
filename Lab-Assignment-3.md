@@ -20,7 +20,7 @@ TwitterFactory - Consists of services to interact with Twitter.
 
 The Controllers and Factories Used can be found in this image:
 
-![](https://github.com/krishna578/ASE-Lab-Assignments/blob/master/Lab%203/Screenshots/Hirarchy.png)
+![](https://github.com/krishna578/ASE-Lab-Assignments/blob/master/Lab3/Screenshots/Hirarchy.png)
 
 
 Tools or Technologies Used :
