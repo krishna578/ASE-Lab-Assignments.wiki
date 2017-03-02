@@ -45,7 +45,6 @@ APPLICATION SCREENSHOTS
 
 ![](https://github.com/krishna578/ASE-Lab-Assignments/blob/master/Lab6/ScreenShots/Screenshot_20170301-205343.png)
 
-
 QUESTION 
 Innovative Smart Watch Application.(Already Done in Lab-5)
 
