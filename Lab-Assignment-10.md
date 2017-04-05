@@ -12,7 +12,7 @@ Programming Approach
 
 Created a web application to perform CRUD operation in MongoDB
 
-###Amazon URI 
+###Amazon URI http://labaws-env.us-west-2.elasticbeanstalk.com/main.html#/
 
 ###Overview
 
